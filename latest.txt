@@ -1,7 +1,7 @@
-version=0.39
-build=40
-url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.39.exe
-size=2288640
-sha256=5f7cb5eb7920aa14e0bbc939c9c83c6c18073d2e93a3bd37782430a6c160c022
-note=Draw on screen, screenshot markup, zoom, teleprompter, mirror
-sig=0ffa71f66e9ed9ccd4484d3ec96a78b430302e9e65a7a94eb151ee4b2b27130d55e5878375a5321b2cd71b5ac6998b019292542d8c474a01d1ce5bc089e4f26e
+version=0.40
+build=41
+url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.40.exe
+size=2388480
+sha256=21bd7f1d48a1c553df7380937471229157ca38d6c2fd9481100f48f5ce7097ac
+note=Stage Manager, Focus, dock numbers, voice memos, dictation
+sig=f01ea802e53ff35e9b38b157f5a7a080721466924e087e542986fc629270e28497a55bf5c24fff7618bcab037abeb9d631118051e1ed54b2ca8372bede05b341
