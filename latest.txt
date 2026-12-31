@@ -1,7 +1,7 @@
-version=0.40
-build=41
-url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.40.exe
-size=2388480
-sha256=21bd7f1d48a1c553df7380937471229157ca38d6c2fd9481100f48f5ce7097ac
-note=Stage Manager, Focus, dock numbers, voice memos, dictation
-sig=f01ea802e53ff35e9b38b157f5a7a080721466924e087e542986fc629270e28497a55bf5c24fff7618bcab037abeb9d631118051e1ed54b2ca8372bede05b341
+version=0.41
+build=42
+url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.41.exe
+size=2606080
+sha256=bc3f62163d5658764875abcc0c0191f9d1a32d48f0e7377ee6d0d83143213628
+note=Files window, colour tags, Get Info, smart folders, app menus
+sig=f224e73bf175976df5f2a78ba4212c412a47969317d17499549f6cbf0a5d247d6d7d55890feb27240a86b8e5f37179ef33e2a7889f048f07fd841916fe6edb76
