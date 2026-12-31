@@ -118,3 +118,12 @@ INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
 DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+----------------------------------------------------------------------
+SOUND EFFECTS
+
+From the SFX Kit by Wyzowl (npm package @fastmotion/sfx), dedicated to the
+public domain under Creative Commons CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+Trimmed and adjusted in loudness for Kaanch.

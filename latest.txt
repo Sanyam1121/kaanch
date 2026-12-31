@@ -1,7 +1,7 @@
-version=0.44
-build=45
-url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.44.exe
-size=2758144
-sha256=7627c5d67b4e31663a58cd36bbe6a7d6a04c3042a6e7b2575f361f8a52b03842
-note=Sound effects, apps and folders grow out of their icon
-sig=4fce57e702eb775322a7da98c9a41948a34dc82498a7225d5dbd90192759e57b477a75db160a81e72d9c7d78df33564901d966636c840140b0298a2470142162
+version=0.45
+build=46
+url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.45.exe
+size=3378176
+sha256=43f97ebec6447f46b92acfbde62d5edcb11f840715b0d5a52a1dbb79cffc509a
+note=New sounds in three styles, and your own sounds
+sig=46d48cc0f0c71c3b4e97afed6b72f47c693c2d0d1f30161d368fdd723f4bb14ff41fc86bc9534fddd3436b5313d054c83c82f21a972107d179f589bd4274f13e
