@@ -1,0 +1,7 @@
+version=0.38
+build=38
+url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.38.exe
+size=2184704
+sha256=3b0f31fbf0e313b4ad0e8c90a419ec5f722fd6846ec5c63f1d8da08983944871
+note=First version to share
+sig=47c5d1c0ea55b00bcfa830c95c4603e6f218218b23b479db99bdc6690757753de967a251d81e2b4dd2c983db0e41780c65612fab0fa7826c458b8710123798d6
