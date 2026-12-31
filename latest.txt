@@ -1,7 +1,7 @@
-version=0.42
-build=43
-url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.42.exe
-size=2616320
-sha256=b4b3fbe87c7d737fc99107b5784da0bfb1866fa650ba5fd3470a637a77287c89
-note=Full bug check: power-cut safe saves, fewer freezes
-sig=21a2583fd39568621291ef080f6f7692640f6fbe23c92cb8f94063ceb5f25b1a4d73df67bec5e507ff1d50ca89ffd972705e29dbb403b608afda49a89524c425
+version=0.43
+build=44
+url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.43.exe
+size=2715648
+sha256=bf02429eec3f472d8d350562ddfeee5101c45b3efb41cc214d3a8e02289528ed
+note=Clean Up My PC, internet speed
+sig=d036553e30be44194af4b4c41950526719a7833cd5a5a2e3200b7ef60ac5c165110a47006878696f02520fe3a8b0c0afff7de1d2b5a73861109f897e5a0473c4
