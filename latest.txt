@@ -1,7 +1,7 @@
-version=0.41
-build=42
-url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.41.exe
-size=2606080
-sha256=bc3f62163d5658764875abcc0c0191f9d1a32d48f0e7377ee6d0d83143213628
-note=Files window, colour tags, Get Info, smart folders, app menus
-sig=f224e73bf175976df5f2a78ba4212c412a47969317d17499549f6cbf0a5d247d6d7d55890feb27240a86b8e5f37179ef33e2a7889f048f07fd841916fe6edb76
+version=0.42
+build=43
+url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.42.exe
+size=2616320
+sha256=b4b3fbe87c7d737fc99107b5784da0bfb1866fa650ba5fd3470a637a77287c89
+note=Full bug check: power-cut safe saves, fewer freezes
+sig=21a2583fd39568621291ef080f6f7692640f6fbe23c92cb8f94063ceb5f25b1a4d73df67bec5e507ff1d50ca89ffd972705e29dbb403b608afda49a89524c425
