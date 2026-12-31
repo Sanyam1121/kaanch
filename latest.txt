@@ -1,7 +1,7 @@
-version=0.45
-build=46
-url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.45.exe
-size=3378176
-sha256=43f97ebec6447f46b92acfbde62d5edcb11f840715b0d5a52a1dbb79cffc509a
-note=New sounds in three styles, and your own sounds
-sig=46d48cc0f0c71c3b4e97afed6b72f47c693c2d0d1f30161d368fdd723f4bb14ff41fc86bc9534fddd3436b5313d054c83c82f21a972107d179f589bd4274f13e
+version=0.46
+build=47
+url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.46.exe
+size=3577344
+sha256=1039250a80a38d7c8274fe07122e1bc15a6d271f4bf1286a44c0347b7adca11b
+note=Sounds for every interaction, app opening zoom removed
+sig=e9fab0abbcd643486a51c21f3add5061d9fbafa8537f0dd0aed6bae2a9d37d01b67d366ccb196911333a72482b05d4f1657c5c4f8230bcacf6b28454924ab575
