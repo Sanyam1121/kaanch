@@ -2,7 +2,7 @@
 
 # Kaanch
 
-A glass desktop for Windows 10 and 11 (64-bit): a dock, a menu bar, a Dynamic Island, quick search, widgets, live wallpapers and Mission Control.
+A glass desktop for Windows 10 and 11 (64-bit): a dock, a menu bar, a Dynamic Island, quick search, widgets, live wallpapers, Mission Control, Split View, drawing on the screen, a teleprompter and more.
 
 ## [Download Kaanch Setup](https://github.com/Sanyam1121/kaanch/raw/main/Kaanch-Setup.exe)
 
@@ -19,6 +19,7 @@ Kaanch looks here for a new version a few times a day and starts it when you tak
 
 ## Good to know
 
+- `Ctrl+Alt+D` draws on the screen, `Ctrl+Alt` and the mouse wheel zooms.
 - `Alt+Space` search, `Win+Tab` Mission Control, `Alt+Tab` windows, `Win+V` clipboard.
 - It hides the Windows taskbar while it runs and puts it back when it quits.
 - It connects to the internet for updates, weather, stocks and currency rates. Your settings and notes stay on your PC.
