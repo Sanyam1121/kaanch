@@ -1,7 +1,7 @@
-version=0.38
-build=38
-url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.38.exe
-size=2184704
-sha256=3b0f31fbf0e313b4ad0e8c90a419ec5f722fd6846ec5c63f1d8da08983944871
-note=First version to share
-sig=47c5d1c0ea55b00bcfa830c95c4603e6f218218b23b479db99bdc6690757753de967a251d81e2b4dd2c983db0e41780c65612fab0fa7826c458b8710123798d6
+version=0.38.1
+build=39
+url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.38.1.exe
+size=2185728
+sha256=452fb447bbd609a99a248e0a6bbab5fd4e3c2b063f5c939f53d43eaadb3f7f20
+note=Fixes a loop after a monitor is switched off
+sig=6fe620cf9d5c07a020e691598246d57770181198b3bfb8a29fc5fe855f7cfcae44945529e1d47c6dda565265f843fbfc6ef208606ae7c9556a841b2990097c86
