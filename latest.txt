@@ -1,7 +1,7 @@
-version=0.49
-build=50
-url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.49.exe
-size=3788800
-sha256=e6b9aa5432d0f6d668267d26829d03a84c4f77b719222aa674287481dc373cba
-note=Snow settles on the search bar, dock and windows, and rolls into snowballs
-sig=3f5a376454f466593e288fb7f084fc4d6df55334c3b59cc18bfc9bc9e4f749a75089c18bdfb2eb65c657eae0be9f69f36056bdfef90a1b14f4e02af200ee92cb
+version=0.50
+build=51
+url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.50.exe
+size=3804160
+sha256=0123668dbd4f8b8f41b731ee6a6dc5737f4982d25332acd83c897238213cd6cb
+note=Carry snowballs and stack them into a snowman; fix for a rare crash when a monitor goes off
+sig=d7f59c41352351c01bc56f9c8cbc74bf304ca7b0e6590df66f02334fcc6b58e515481eac851399b6a17b031e18fbfbd19a86fc50340c2b6c67f73fe0f62972c0
