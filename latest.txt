@@ -1,7 +1,7 @@
-version=0.46
-build=47
-url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.46.exe
-size=3577344
-sha256=1039250a80a38d7c8274fe07122e1bc15a6d271f4bf1286a44c0347b7adca11b
-note=Sounds for every interaction, app opening zoom removed
-sig=e9fab0abbcd643486a51c21f3add5061d9fbafa8537f0dd0aed6bae2a9d37d01b67d366ccb196911333a72482b05d4f1657c5c4f8230bcacf6b28454924ab575
+version=0.47
+build=48
+url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.47.exe
+size=3758080
+sha256=59c238c631ae0f658380cbb9fd932c5a5f74cb55b191a64b2da508032e98d89e
+note=A pet on the dock, a dock game, spin the wheel, a ball to throw, cursor trails, seasons and an aquarium
+sig=e894c1f12a26888dad48b95ef90ec5fe063b4015b065a189801574c308b82d4e6e483ffebe71da59c87a2e645fdb185861707f38a327bf5ed9dd4ffb35f3b42a
