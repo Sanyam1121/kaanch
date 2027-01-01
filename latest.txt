@@ -1,7 +1,7 @@
-version=0.47
-build=48
-url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.47.exe
-size=3758080
-sha256=59c238c631ae0f658380cbb9fd932c5a5f74cb55b191a64b2da508032e98d89e
-note=A pet on the dock, a dock game, spin the wheel, a ball to throw, cursor trails, seasons and an aquarium
-sig=e894c1f12a26888dad48b95ef90ec5fe063b4015b065a189801574c308b82d4e6e483ffebe71da59c87a2e645fdb185861707f38a327bf5ed9dd4ffb35f3b42a
+version=0.48
+build=49
+url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.48.exe
+size=3760640
+sha256=f81b2075a8bd48dc445b1b2757b9a421dd9a3aaa271676c0419119a241c88281
+note=Snowfall over the whole desktop
+sig=f3f7b2bd809ed4dd20ac37c6633aa921da296d3b4ecc58860ecd985bb5d2b328bf3a44a5ac4752dd8e4349591de6de68c5cca6823c0c362aa211a63de4232f26
