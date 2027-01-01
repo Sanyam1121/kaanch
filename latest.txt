@@ -1,7 +1,7 @@
-version=0.48
-build=49
-url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.48.exe
-size=3760640
-sha256=f81b2075a8bd48dc445b1b2757b9a421dd9a3aaa271676c0419119a241c88281
-note=Snowfall over the whole desktop
-sig=f3f7b2bd809ed4dd20ac37c6633aa921da296d3b4ecc58860ecd985bb5d2b328bf3a44a5ac4752dd8e4349591de6de68c5cca6823c0c362aa211a63de4232f26
+version=0.49
+build=50
+url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.49.exe
+size=3788800
+sha256=e6b9aa5432d0f6d668267d26829d03a84c4f77b719222aa674287481dc373cba
+note=Snow settles on the search bar, dock and windows, and rolls into snowballs
+sig=3f5a376454f466593e288fb7f084fc4d6df55334c3b59cc18bfc9bc9e4f749a75089c18bdfb2eb65c657eae0be9f69f36056bdfef90a1b14f4e02af200ee92cb
