@@ -1,7 +1,7 @@
-version=0.52
-build=53
-url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.52.exe
-size=3934208
-sha256=730205a976fa71c07140f39ae3f1f52ba09ca32ace2f1a1a393f15663f25948f
-note=New logo, and red, yellow and green window buttons
-sig=f07a37c50fc00bf6e42c8e01a38ebcebef1fa7f91562147759836984cc5cfbe716f93e2d0309dcba1841d058345f0653c0b6f551e7600744f7d7fc9a4b4f05a9
+version=0.53
+build=54
+url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.53.exe
+size=3939328
+sha256=821b5987447195ba413d21b3ec7e651de8c122182802a4e460f1f848bbdb1c25
+note=Cleaner window buttons: no line through them
+sig=a7ab0397efc0696795619da633bbec2a635e505cd1c3e25ae39716b41ab8ae03276235866a55bb4d737712d40f95a756d57521f3beca5a8780f16867d290472f
