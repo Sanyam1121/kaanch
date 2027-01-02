@@ -1,7 +1,7 @@
-version=0.53
-build=54
-url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.53.exe
-size=3939328
-sha256=821b5987447195ba413d21b3ec7e651de8c122182802a4e460f1f848bbdb1c25
-note=Cleaner window buttons: no line through them
-sig=a7ab0397efc0696795619da633bbec2a635e505cd1c3e25ae39716b41ab8ae03276235866a55bb4d737712d40f95a756d57521f3beca5a8780f16867d290472f
+version=0.54
+build=55
+url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.54.exe
+size=3940864
+sha256=ab9b34f95d5642bc0249b878bc1b58e312a97cfa8a66597fa5b139b2fd38db4b
+note=Settings pages scroll, nothing spills out of the window
+sig=5628de1fe10f11b372eb991b03b0d7a5cb5fbd819fd3c4c1f58ddf40af337ae11087d35b65dc2049f257c0eb4862fb783c7c1885be78ce4e2835692649fef621
