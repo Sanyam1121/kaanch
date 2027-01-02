@@ -1,7 +1,7 @@
-version=0.54
-build=55
-url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.54.exe
-size=3940864
-sha256=ab9b34f95d5642bc0249b878bc1b58e312a97cfa8a66597fa5b139b2fd38db4b
-note=Settings pages scroll, nothing spills out of the window
-sig=5628de1fe10f11b372eb991b03b0d7a5cb5fbd819fd3c4c1f58ddf40af337ae11087d35b65dc2049f257c0eb4862fb783c7c1885be78ce4e2835692649fef621
+version=0.55
+build=56
+url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.55.exe
+size=4070912
+sha256=e6b70b4de2d51ffd152fcbaa58f01fc9120479d41c89f81c27b6d4d5d5fe5678
+note=Glass cursor, full uninstaller, hide my screen, rain alerts
+sig=3b65beb933355b632ce02fd4186632d32cbd01df76da167afe30217ca2dacace2df82a36f809f6fb8c5a2f1c4c58a205aa22f47b7612698842d1fc2ccb0d253b
