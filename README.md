@@ -25,3 +25,7 @@ Kaanch looks here for a new version a few times a day and starts it when you tak
 - It connects to the internet for updates, weather, stocks and currency rates. Your settings and notes stay on your PC.
 
 Parts by others, with their licences: [LICENSES.txt](LICENSES.txt)
+
+## Counting
+
+Once a day an installed Kaanch fetches one tiny file from this page's releases, so that its maker can see how many people use it. Nothing about you or your PC is sent. You can turn it off in Settings > General > Count This PC.

@@ -1,7 +1,7 @@
-version=0.50
-build=51
-url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.50.exe
-size=3804160
-sha256=0123668dbd4f8b8f41b731ee6a6dc5737f4982d25332acd83c897238213cd6cb
-note=Carry snowballs and stack them into a snowman; fix for a rare crash when a monitor goes off
-sig=d7f59c41352351c01bc56f9c8cbc74bf304ca7b0e6590df66f02334fcc6b58e515481eac851399b6a17b031e18fbfbd19a86fc50340c2b6c67f73fe0f62972c0
+version=0.51
+build=52
+url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.51.exe
+size=3833344
+sha256=575841182d6877015ad5574e6f72227a13ddff180e76daba200f69ecc4bb6bcd
+note=A fix for the dock and menu bar getting stuck, and this card that tells you about updates
+sig=49f00e51ef7b972e7ba684799081e7bab5c304bb644f25acfa93f4c91f3158bca709faae0edd95d3ff479ee77e4a8af21c21c903df2b3f682ea3114e96b6478e
