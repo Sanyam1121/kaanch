@@ -1,7 +1,7 @@
-version=0.51
-build=52
-url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.51.exe
-size=3833344
-sha256=575841182d6877015ad5574e6f72227a13ddff180e76daba200f69ecc4bb6bcd
-note=A fix for the dock and menu bar getting stuck, and this card that tells you about updates
-sig=49f00e51ef7b972e7ba684799081e7bab5c304bb644f25acfa93f4c91f3158bca709faae0edd95d3ff479ee77e4a8af21c21c903df2b3f682ea3114e96b6478e
+version=0.52
+build=53
+url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.52.exe
+size=3934208
+sha256=730205a976fa71c07140f39ae3f1f52ba09ca32ace2f1a1a393f15663f25948f
+note=New logo, and red, yellow and green window buttons
+sig=f07a37c50fc00bf6e42c8e01a38ebcebef1fa7f91562147759836984cc5cfbe716f93e2d0309dcba1841d058345f0653c0b6f551e7600744f7d7fc9a4b4f05a9
