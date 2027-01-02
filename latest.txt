@@ -1,7 +1,7 @@
-version=0.60
-build=61
-url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.60.exe
-size=4233728
-sha256=61f31cd137f397d36638a45b18e9387147364eb29412f8e22f53db7863c3c851
-note=Kaanch Remote: your phone as mouse, keyboard, media remote and dock
-sig=8a64052db07fc481262f4125820e644d410ee728b9ecae0cc04f8359aedbdf875523c7982e79c782765b89d84929efac094e2938f8e8c8068eeee6ef8006f1ea
+version=0.61
+build=62
+url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.61.exe
+size=4240384
+sha256=6cb6a4495027fc7a0570174df0e624e6ba6cbe22ac6a4d40f58cc070abca6b69
+note=Bug check: smoother remote, and Kaanch restarts itself after any crash
+sig=91c7a60ba32d775d10e51091edc253d238d7f288687f678bf16c8f03c50a893e8f09eb133ddaa48fc3f280aa511bf9825cc98bdc1886d324f1b879e0c1b13b07
