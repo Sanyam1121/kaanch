@@ -1,7 +1,7 @@
-version=0.59
-build=60
-url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.59.exe
-size=4199936
-sha256=903e2824fa1a202e311f7f8e3e2db64da51a7a00f293185f6b5327799a40cb07
-note=Copy text from anything, screen time, Bluetooth battery levels
-sig=1cd365cc6e6c06b451e340354c5d69ecb946f8a3595aa70bf52e9ac0f46264d6aa935e1f257a2c9033c769ec30c5a87ea7d9e7b8f06353f77e1dc91008105984
+version=0.60
+build=61
+url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.60.exe
+size=4233728
+sha256=61f31cd137f397d36638a45b18e9387147364eb29412f8e22f53db7863c3c851
+note=Kaanch Remote: your phone as mouse, keyboard, media remote and dock
+sig=8a64052db07fc481262f4125820e644d410ee728b9ecae0cc04f8359aedbdf875523c7982e79c782765b89d84929efac094e2938f8e8c8068eeee6ef8006f1ea
