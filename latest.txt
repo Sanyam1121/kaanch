@@ -1,7 +1,7 @@
-version=0.56
-build=57
-url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.56.exe
-size=4114944
-sha256=9c79ce6983ea753fde989986a441119051c9fbf39478585ca82da41729ef9546
-note=Real glass in the cursor, no dot, drawing pad, guest drop, open on PC, find my phone
-sig=06426e015df2046de32076210d2b09d8154f5912b4c81cc5ad3aedb354301406082491387038b632a6bd9b0e5504a96e8b069ab8e1723ef149c32b629e55a358
+version=0.57
+build=58
+url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.57.exe
+size=4138496
+sha256=8cc80f7d3ee62aca3a79c0bd2e3bba5ca8858d3892f943de3eac701a087b6926
+note=PC history, alerts on your phone, phone notifications in the island
+sig=4ae8d80f29e4c58327c62c09230b38a527789b885966ae9410e1eac8a238befc5af98b0d686153c8b8cabbab05c83e147dd29ae9a70103d3246317d0e5339213
