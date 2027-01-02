@@ -1,7 +1,7 @@
-version=0.57
-build=58
-url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.57.exe
-size=4138496
-sha256=8cc80f7d3ee62aca3a79c0bd2e3bba5ca8858d3892f943de3eac701a087b6926
-note=PC history, alerts on your phone, phone notifications in the island
-sig=4ae8d80f29e4c58327c62c09230b38a527789b885966ae9410e1eac8a238befc5af98b0d686153c8b8cabbab05c83e147dd29ae9a70103d3246317d0e5339213
+version=0.58
+build=59
+url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.58.exe
+size=4142080
+sha256=38bfc1493d90ac2f59419063ccbf40f649886970664699cbf9f34c115919abcf
+note=Glass cursor: bends apps with Netflix open, glassier arrow, Small, Normal and Large
+sig=df6b66576160599c05d54063cf27960843e1ee11b0287de478c14193977e29edfba749cc595f8b8b7fccc3e955c6f4ad887ced35a76e0ef3faa6d5940f128dfc
