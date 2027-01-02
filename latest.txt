@@ -1,7 +1,7 @@
-version=0.58
-build=59
-url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.58.exe
-size=4142080
-sha256=38bfc1493d90ac2f59419063ccbf40f649886970664699cbf9f34c115919abcf
-note=Glass cursor: bends apps with Netflix open, glassier arrow, Small, Normal and Large
-sig=df6b66576160599c05d54063cf27960843e1ee11b0287de478c14193977e29edfba749cc595f8b8b7fccc3e955c6f4ad887ced35a76e0ef3faa6d5940f128dfc
+version=0.59
+build=60
+url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.59.exe
+size=4199936
+sha256=903e2824fa1a202e311f7f8e3e2db64da51a7a00f293185f6b5327799a40cb07
+note=Copy text from anything, screen time, Bluetooth battery levels
+sig=1cd365cc6e6c06b451e340354c5d69ecb946f8a3595aa70bf52e9ac0f46264d6aa935e1f257a2c9033c769ec30c5a87ea7d9e7b8f06353f77e1dc91008105984
