@@ -1,7 +1,7 @@
-version=0.55
-build=56
-url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.55.exe
-size=4070912
-sha256=e6b70b4de2d51ffd152fcbaa58f01fc9120479d41c89f81c27b6d4d5d5fe5678
-note=Glass cursor, full uninstaller, hide my screen, rain alerts
-sig=3b65beb933355b632ce02fd4186632d32cbd01df76da167afe30217ca2dacace2df82a36f809f6fb8c5a2f1c4c58a205aa22f47b7612698842d1fc2ccb0d253b
+version=0.56
+build=57
+url=https://raw.githubusercontent.com/Sanyam1121/kaanch/main/download/Kaanch-0.56.exe
+size=4114944
+sha256=9c79ce6983ea753fde989986a441119051c9fbf39478585ca82da41729ef9546
+note=Real glass in the cursor, no dot, drawing pad, guest drop, open on PC, find my phone
+sig=06426e015df2046de32076210d2b09d8154f5912b4c81cc5ad3aedb354301406082491387038b632a6bd9b0e5504a96e8b069ab8e1723ef149c32b629e55a358
